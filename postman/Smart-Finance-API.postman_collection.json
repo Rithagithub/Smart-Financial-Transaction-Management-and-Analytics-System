@@ -1,0 +1,39 @@
+{
+  "info": {
+    "name": "Smart Finance API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List transactions",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/transactions"
+      }
+    },
+    {
+      "name": "Dashboard summary",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/transactions/summary"
+      }
+    },
+    {
+      "name": "Create transaction",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"description\": \"Sample customer payment\", \"category\": \"Services\", \"amount\": 2500, \"transactionDate\": \"2026-11-25\", \"type\": \"INCOME\", \"status\": \"COMPLETED\", \"referenceCode\": \"DEMO-001\"}"
+        },
+        "url": "http://localhost:8080/api/transactions"
+      }
+    }
+  ]
+}
